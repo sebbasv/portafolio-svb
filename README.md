@@ -68,7 +68,7 @@ conviene regenerarla; la URL está en las etiquetas `og:image` de `index.html`.
 
 ## Contacto
 
-WhatsApp e Instagram están centralizados en `src/data/site.js` y se reusan en
+WhatsApp está centralizado en `src/data/site.js` y se reusa en
 todos los llamados a la acción.
 
 ## Visitas
@@ -81,7 +81,7 @@ producción, así que `npm run dev` no suma visitas.
 En el panel aparecen:
 
 - `/?lang=es` y `/?lang=en`: visitas, según el idioma en que se vio la página.
-- `click-whatsapp`, `click-instagram`, `click-email`, `click-github`: clics en
+- `click-whatsapp`, `click-email`, `click-github`: clics en
   los links de contacto. El título dice desde qué sección (`header`, `top`,
   `servicios`, `contacto`, `menu-fullscreen`).
 
